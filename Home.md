@@ -12,7 +12,7 @@ Streams :
 
 Future :
 >
-1. A Future represents a value or error that will be available at some time in the future. 
+1. A Future represents a single value either an error or data that (delivers asynchronously ) will be available at some time in the future. 
 2. It is used for asynchronous programming, similar to streams.
 3. However, unlike streams, futures represent a single value or error rather than a sequence of events.
 4. Future has 3 states Uncompleted, Completed with value and Completed with an error.
