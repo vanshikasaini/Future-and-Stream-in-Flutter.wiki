@@ -19,6 +19,6 @@ Future :
 
 FutureBuilder -> is a widget that comes with the Flutter SDK.
 FutureBuilder has a future and builder method, and it automatically rebuilds its children when the Future completes.
--> It does that by calling its builder method which takes a context and a snapshot of the current State of the Future.
--> We can check the snapshot to see if the Future is completed with an error and report it using hasError property.
-->We can check the hasData property to see if it is completed with a value.
+- It does that by calling its builder method which takes a context and a snapshot of the current State of the Future.
+- We can check the snapshot to see if the Future is completed with an error and report it using hasError property.
+- We can check the hasData property to see if it is completed with a value.
